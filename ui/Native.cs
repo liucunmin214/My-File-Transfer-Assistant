@@ -45,7 +45,7 @@ public struct FtUpdateInfo
 public static class Core
 {
     private const string Dll = "sync_core.dll";
-    public const string AppVersion = "V1.3.0";
+    public const string AppVersion = "V1.3.1";
     public const string RepoUrl = "https://github.com/liucunmin214/My-File-Transfer-Assistant";
 
     public static FtConfig Config;

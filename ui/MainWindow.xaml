@@ -48,7 +48,7 @@
                 <StackPanel Grid.Row="2">
                     <Border Height="1" Background="{DynamicResource DividerBrush}" Margin="0,0,0,14" />
                     <TextBlock x:Name="SidebarDeviceName" Style="{StaticResource SubText}" TextTrimming="CharacterEllipsis" />
-                    <TextBlock Text="V1.3.0  ·  WPF 界面" Style="{StaticResource MutedText}" Margin="0,6,0,0" />
+                    <TextBlock Text="V1.3.1  ·  WPF 界面" Style="{StaticResource MutedText}" Margin="0,6,0,0" />
                 </StackPanel>
             </Grid>
         </Border>
@@ -347,7 +347,7 @@
                                            HorizontalAlignment="Center" VerticalAlignment="Center" />
                             </Border>
                             <TextBlock Text="My File Transfer Assistant" FontSize="24" FontWeight="SemiBold" Margin="0,18,0,6" />
-                            <TextBlock Text="版本 V1.3.0  ·  WPF + XAML 界面" Style="{StaticResource SubText}" />
+                            <TextBlock Text="版本 V1.3.1  ·  WPF + XAML 界面" Style="{StaticResource SubText}" />
                             <TextBlock Text="一款 Windows 局域网文件传输工具。界面使用 WPF 重写，设备发现、配置与文件传输仍由原生 C 核心 sync_core.dll 提供。"
                                        Style="{StaticResource SubText}" Margin="0,18,0,0" />
                             <TextBlock Margin="0,14,0,0">

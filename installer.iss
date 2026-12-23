@@ -4,9 +4,9 @@
 
 #define AppName "My File Transfer Assistant"
 #define AppPublisher "ModularData"
-#define AppVersion "V1.3.0"
+#define AppVersion "V1.3.1"
 #define AppExeName "MyFileTransferAssistant.exe"
-#define AppSetupName "Setup_MyFileTransferAssistant_V1.3.0"
+#define AppSetupName "Setup_MyFileTransferAssistant_V1.3.1"
 #define AppRegKey "Software\My File Transfer Assistant"
 #ifndef DistDir
 #define DistDir "dist\MyFileTransferAssistant"
